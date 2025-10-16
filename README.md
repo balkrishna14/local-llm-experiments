@@ -24,6 +24,10 @@ In terminal:
 - LLaMA 3 responds directly in terminal.
 - No API or internet required after installation.
 
+## 🌌 Screenshot
+
+![LLaMA 3 Terminal Screenshot](screenshots/LLM_terminal.png)
+
 ## 🧩 Notes
 - Works offline and fully local.
 - Hardware used: MacBook Air M4, 16 GB RAM.
